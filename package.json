@@ -1,0 +1,6 @@
+{
+  "name": "yahoo-finance-proxy",
+  "version": "1.0.0",
+  "description": "Yahoo Finance proxy for Vercel Serverless",
+  "private": true
+}
